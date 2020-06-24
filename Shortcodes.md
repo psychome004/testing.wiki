@@ -9,11 +9,3 @@
 **Creates a tab that shows posts based on views and likes. Must be used only inside the layout builder of YKA Tabs Siteorigin Widget** 
 
 > `[yka_trending_tabs post_type='post' posts_per_page='number of posts to be shown'  style='grid-details'  days_ago='365']`
-
-**Shows latest posts with a Load More Button**
-
-> `[orbit_query pagination='1' post_type='any-post-slug' posts_per_page='number of posts to be shown'  style='grid-details']`
-
-**Shows latest posts based on category**
-
-> `[orbit_query post_type='any-post-slug' posts_per_page='number of posts to be shown' style='grid' category="any_category_name"]`
