@@ -12,7 +12,7 @@
 
 **Shows latest posts with a Load More Button**
 
-> [orbit_query pagination='1' post_type='any-post-slug' posts_per_page='number of posts to be shown'  style='grid-details']
+> `[orbit_query pagination='1' post_type='any-post-slug' posts_per_page='number of posts to be shown'  style='grid-details']`
 
 **Shows latest posts based on category**
 
