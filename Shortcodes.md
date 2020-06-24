@@ -1,2 +1,1 @@
-## Homepage Header Jumbotron
-`**[yka3_jumbotron]**`
+## Homepage Header Jumbotron `**[yka3_jumbotron]**`
