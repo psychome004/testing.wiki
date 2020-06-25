@@ -17,6 +17,12 @@
 
 >`[yka_login_link text='button-text' redirect='/me/' modal='#submit-modal' class='login-modal-link' view='submit']`
 
-**Bootstrap row and bootstrap column**
+**Bootstrap row**
+> `[yka_bootstrap_row] **your-content** [/yka_bootstrap_row]`
 
-> `[yka_bootstrap_row][yka_bootstrap_column] **your-content** [/yka_bootstrap_column][/yka_bootstrap_row]`
+**Bootstrap column _width_ can be _xs/sm/md/lg_ and * can be any _number_ b/w _1-12_**
+
+>`[yka_bootstrap_column class='col-width-*'] **your-content** [/yka_bootstrap_column]`
+
+**Bootstrap row and bootstrap column**
+> `[yka_bootstrap_row][yka_bootstrap_column class='col-sm-numbers b/w 1-12'] **your-content** [/yka_bootstrap_column][/yka_bootstrap_row]`
