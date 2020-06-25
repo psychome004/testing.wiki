@@ -1,5 +1,5 @@
 
-**Fetches #x number of latest posts provided in the _posts_per_page_ attribute, checks for the view_count of #x posts fetched and shows unique users-avatar**
+**Fetches #x latest posts provided in the _posts_per_page_ attribute, checks for the view_count of #x posts fetched and shows unique users-avatar**
 
 > `[yka_latest_avatars posts_per_page='number of posts' trail_text='your-text' limit='number of users to be shown']` 
 
