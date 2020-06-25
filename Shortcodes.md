@@ -1,40 +1,22 @@
-**Homepage Header Jumbotron** 
 
-> `[yka3_jumbotron]`
+**Fetches #x number of latest posts provided in the _posts_per_page_ attribute, checks for the view_count of #x posts fetched and shows unique users-avatar**
 
-**Trending Users based on views** 
+> `[yka_latest_avatars posts_per_page='number of posts' trail_text='your-text' limit='number of users to be shown']` 
 
->`[yka_trending_users title='your_title' views='views count' users='number of users to be shown']`
+***
 
-**Creates a tab that shows posts based on views and likes. Must be used only inside the layout builder of YKA Tabs Siteorigin Widget** 
+**Shows total number of users and total number of published posts by the users**
 
-> `[yka_trending_tabs post_type='post' posts_per_page='number of posts to be shown'  style='grid-details'  days_ago='365']`
+> `[yka_posts_users_stat cache_hour='4']`
 
-**Homepage Header Jumbotron** 
+**Redirects to author page, works only for logged in users**
 
-> `[yka3_jumbotron]`
+> `[yka_redirect_to_author_profile]`
 
-**Trending Users based on views** 
+**Visible  to logged out users only**
 
->`[yka_trending_users title='your_title' views='views count' users='number of users to be shown']`
+>`[yka_login_link text='button-text' redirect='/me/' modal='#submit-modal' class='login-modal-link' view='submit']`
 
-**Creates a tab that shows posts based on views and likes. Must be used only inside the layout builder of YKA Tabs Siteorigin Widget** 
+**Bootstrap row and bootstrap column**
 
-> `[yka_trending_tabs post_type='post' posts_per_page='number of posts to be shown'  style='grid-details'  days_ago='365']`
-
-**Edit User Profile from frontend**
-
-> `[yka-profile-edit]`
-
-**Horizontal rule with some text in the middle**
-
-> `[yka-title background='any-name for changing the background color via css' title='your-title']`
-
-
-**Ghost Button. Shows #submit-modal if not logged in else it redirects to /me **
-
-> `[yka_ghost_button text='your-text']`
-
-**Header banner for creating a new post. Shows ghost button if logged in else it shows two buttons from customize-theme-header-section **
-
-> `[yka_jumbotron]`
+> `[yka_bootstrap_row][yka_bootstrap_column] **your-content** [/yka_bootstrap_column][/yka_bootstrap_row]`
