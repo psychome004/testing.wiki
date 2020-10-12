@@ -4,4 +4,4 @@
 4. Team Page -> **Partially completed**
 5. single-series -> **some confusion**
 6. single-videos -> **Not completed**
-7. Footer-> **Social icon links**
+7. Footer-> **Completed**
