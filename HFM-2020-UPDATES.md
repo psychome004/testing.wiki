@@ -3,5 +3,5 @@
 3. Contact Us -> **Styles**
 4. Team Page -> **Partially completed**
 5. single-series -> **some confusion**
-6. single-videos -> **Not completed**
+6. single-videos -> **Completed**
 7. Footer-> **Completed**
