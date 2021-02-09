@@ -20,6 +20,9 @@
 * slider speed
 * Color option for topbar
 
+**Featured Slider Settings**
+***
+
 **Fonts**
 ***
 * All options from sp-core
