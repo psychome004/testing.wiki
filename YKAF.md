@@ -18,4 +18,24 @@
 3. status: publish[by default its draft]
 > **Now simply POST THE REQUEST with all the required details**
 
+***
+
+### How to add attachment to a conversation ?
+
+1. Endpoint **https://app.ykasandbox.com/wp-json/v2/media/**
+
+> **Headers required**
+1. Authorization: Basic _**your_base64encoded_usernameyour_base64encoded_password**_
+#### For audio [.mp3 file]
+1. Content-Type: audio/mpeg
+2. Content-Disposition: attachment; filename="filename.mp3"
+#### For image [.jpeg file]
+1. Content-Type: image/jpeg
+2. Content-Disposition: attachment; filename="filename.jpeg"
+> **Body Parameters**
+1. file: _**file_path**_
+2. post_parent: _**id of the conversation**_
+> **Now simply POST THE REQUEST**
+
+
 **Reference:** https://github.com/Sputznik/auth/blob/master/lib/helpers/wp.dart
