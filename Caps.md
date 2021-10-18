@@ -11,7 +11,8 @@
 2. content
 3. status: publish[by default its draft]
 4. tags: tag_1, tag_2 ,....
-5. slide_gradient: []
+5. capsule_gradient: []
+6. featured_media: uploaded_image_id
 > **Now simply POST THE REQUEST**
 
 
