@@ -1,4 +1,16 @@
 ### Page Title and Slug
+|||
+
+| Page Title | Slug |
+| --- | --- |
+| Search | search |
+| Newsfeed | newsfeed |
+| Edit | edit |
+| Hindi | Hindi |
+| Start Writing | me |
+| Request new feature | request-new-feature|
+| Request Profile Deletion | request-profile-deletion|
+
 
 - Homepage(Must be set as the front-page)
 - Search -> search
