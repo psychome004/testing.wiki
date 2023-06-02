@@ -1,0 +1,70 @@
+#### This theme requires setting up some custom tables
+
+* If not logged in, login with your user id
+* hit the following url `<wordpress_url>/wp-admin/admin-ajax.php?action=yka_db_init`
+* this will setup all required custom tables in the db.
+
+#### Update Contributor Capabilities
+
+* If not logged in, login with your user id
+* hit the following url `<wordpress_url>/wp-admin/admin-ajax.php?action=yka_add_caps`
+* this will update capabilities for Contributor level Users.
+
+#### Update Author Capabilities
+
+* If not logged in, login with your user id
+* hit the following url `<wordpress_url>/wp-admin/admin-ajax.php?action=yka_add_caps_author`
+* this will update capabilities for Author level Users.
+
+#### Social Login
+* If not logged in, login with your user id
+* hit the following url `<wordpress_url>/wp-admin/customize.php`
+* open the social login section and add the `API_KEY` 
+
+#### Required Pages
+`List of blank pages to be created in the backend`
+
+| Page Title | Slug |
+| --- | --- |
+| Search | search |
+| Newsfeed | newsfeed |
+| Edit | edit |
+| Hindi | hindi(not blank)   |
+| Start Writing | me |
+| Request new feature | request-new-feature(not blank) | 
+| Request Profile Deletion | request-profile-deletion(not blank) |
+
+`Homepage` must be set as the `front-page` (go to Settings -> Reading -> Your homepage displays -> Homepage)
+
+#### Permalink structure
+
+* Change permalink settings to "Month and name"
+
+#### Custom structures for your category and tag URLs
+
+* Tag base      -> topic
+* Category base -> category
+
+
+#### Multisite
+
+*  Steps to be followed to setup each subdomain
+
+* [Custom Tables](https://github.com/psychome004/testing/wiki/_new#this-theme-requires-setting-up-some-custom-tables)
+
+* [Contributor Capabilities](https://github.com/psychome004/testing/wiki/_new#update-contributor-capabilities)
+
+* [Author Capabilities](https://github.com/psychome004/testing/wiki/_new#update-author-capabilities)
+
+* [Social Login](https://github.com/psychome004/testing/wiki/_new#social-login)
+
+* [Required Pages](https://github.com/psychome004/testing/wiki/_new#required-pages)
+
+* [Permalink Structure](https://github.com/psychome004/testing/wiki/_new#permalink-structure)
+
+* [Category, Tag URLs](https://github.com/psychome004/testing/wiki/_new#custom-structures-for-your-category-and-tag-urls)
+
+
+
+
+
