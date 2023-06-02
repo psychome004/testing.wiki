@@ -42,10 +42,12 @@
 
 #### Permalink structure
 
-* Change permalink settings to "Month and name"
+* hit the following url `<wordpress_url>/wp-admin/options-permalink.php`
+* change permalink structure to "Month and name"
 
-#### Custom structures for your category and tag URLs
+#### Custom structures for category and tag URLs
 
+* hit the following url `<wordpress_url>/wp-admin/options-permalink.php`
 * Tag base      -> topic
 * Category base -> category
 
