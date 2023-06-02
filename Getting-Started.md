@@ -50,20 +50,19 @@
 
 *  Steps to be followed to setup each subdomain
 
-* [Custom Tables](https://github.com/psychome004/testing/wiki/_new#this-theme-requires-setting-up-some-custom-tables)
+* [Custom Tables](https://github.com/psychome004/testing/wiki/Getting-Started#this-theme-requires-setting-up-some-custom-tables)
 
-* [Contributor Capabilities](https://github.com/psychome004/testing/wiki/_new#update-contributor-capabilities)
+* [Contributor Capabilities](https://github.com/psychome004/testing/wiki/Getting-Started#update-contributor-capabilities)
 
-* [Author Capabilities](https://github.com/psychome004/testing/wiki/_new#update-author-capabilities)
+* [Author Capabilities](https://github.com/psychome004/testing/wiki/Getting-Started#update-author-capabilities)
 
-* [Social Login](https://github.com/psychome004/testing/wiki/_new#social-login)
+* [Social Login](https://github.com/psychome004/testing/wiki/Getting-Started#social-login)
 
-* [Required Pages](https://github.com/psychome004/testing/wiki/_new#required-pages)
+* [Required Pages](https://github.com/psychome004/testing/wiki/Getting-Started#required-pages)
 
-* [Permalink Structure](https://github.com/psychome004/testing/wiki/_new#permalink-structure)
+* [Permalink Structure](https://github.com/psychome004/testing/wiki/Getting-Started#permalink-structure)
 
-* [Category, Tag URLs](https://github.com/psychome004/testing/wiki/_new#custom-structures-for-your-category-and-tag-urls)
-
+* [Category, Tag URLs](https://github.com/psychome004/testing/wiki/Getting-Started#custom-structures-for-your-category-and-tag-urls)
 
 
 
