@@ -1,4 +1,4 @@
-#### This theme requires setting up some custom tables
+#### Setting up some custom tables
 
 * If not logged in, login with your user id
 * hit the following url `<wordpress_url>/wp-admin/admin-ajax.php?action=yka_db_init`
@@ -50,7 +50,7 @@
 
 *  Steps to be followed to setup each subdomain
 
-* [Custom Tables](https://github.com/psychome004/testing/wiki/Getting-Started#this-theme-requires-setting-up-some-custom-tables)
+* [Custom Tables](https://github.com/psychome004/testing/wiki/Getting-Started#setting-up-some-custom-tables)
 
 * [Contributor Capabilities](https://github.com/psychome004/testing/wiki/Getting-Started#update-contributor-capabilities)
 
