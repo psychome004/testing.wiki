@@ -17,9 +17,11 @@
 * this will update capabilities for Author level Users.
 
 #### Social Login
+
 * If not logged in, login with your user id
 * hit the following url `<wordpress_url>/wp-admin/customize.php`
-* open the social login section and add the `API_KEY` 
+* open the social login section and add the `API_KEY`
+* click the publish button 
 
 #### Required Pages
 `List of blank pages to be created in the backend`
@@ -37,19 +39,21 @@
 #### Front Page
 
 * Create a page (Homepage)
-
 * to set this page as the `front-page` go to Settings -> Reading -> Your homepage displays -> Homepage
+* save changes
 
 #### Permalink structure
 
 * hit the following url `<wordpress_url>/wp-admin/options-permalink.php`
 * change permalink structure to "Month and name"
+* save changes 
 
 #### Custom structures for category and tag URLs
 
 * hit the following url `<wordpress_url>/wp-admin/options-permalink.php`
-* Tag base      -> topic
-* Category base -> category
+* set the value of `Tag base` to `topic`
+* set the value of `Category base to `category`
+* save changes
 
 
 #### Multisite
@@ -69,7 +73,3 @@
 * [Permalink Structure](https://github.com/psychome004/testing/wiki/Getting-Started#permalink-structure)
 
 * [Category, Tag URLs](https://github.com/psychome004/testing/wiki/Getting-Started#custom-structures-for-your-category-and-tag-urls)
-
-
-
-
