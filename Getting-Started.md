@@ -34,7 +34,11 @@
 | Request new feature | request-new-feature(not blank) | 
 | Request Profile Deletion | request-profile-deletion(not blank) |
 
-`Homepage` must be set as the `front-page` (go to Settings -> Reading -> Your homepage displays -> Homepage)
+#### Front Page
+
+* Create a page (Homepage)
+
+* to set this page as the `front-page` go to Settings -> Reading -> Your homepage displays -> Homepage
 
 #### Permalink structure
 
