@@ -7,8 +7,18 @@
 #### Single Post Components
 * More from author section shows an empty gray section if the current author does not have any posts (also if the sidebar does not have any content)
 
+### List of Components to be created
+
 #### AppBar
-* Must be easily customizable
+* Properties
+. Leading Slot
+. Trailing Slot
+. Background Color
+. Text Color
+. AppBar title (Title must be automatically truncated based on the width of the window)
+
+#### Button
+
 
 #### Footer
 * Must be easily customizable
