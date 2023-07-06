@@ -17,7 +17,13 @@
 . Text Color
 . AppBar title (Title must be automatically truncated based on the width of the window)
 
-#### Button
+#### Button / anchor / router-link
+* style:  Default, Rounded, Outlined
+* ripple: bool
+* Button / anchor / router-link
+* class
+* events
+
 
 
 #### Footer
