@@ -11,18 +11,31 @@
 
 #### AppBar
 * Properties
-. Leading Slot
+. Leading Slot [Show back button(if the slot is empty) to go back 1 step ]
 . Trailing Slot
 . Background Color
 . Text Color
 . AppBar title (Title must be automatically truncated based on the width of the window)
+. Refer (https://mui.com/material-ui/react-app-bar/)
+.
 
 #### Button / anchor / router-link
 * style:  Default, Rounded, Outlined
 * ripple: bool
 * Button / anchor / router-link
 * class
-* events
+
+*Refer (https://mui.com/material-ui/react-button/) 
+* Can have class or props for changing the default heigh [small,medium,large]
+* hover animation
+* ripple animation
+* events [Button should emit all the available events]
+* Remove v-attrs
+
+#### IconButton
+* Refer (https://mui.com/material-ui/react-button/#icon-button)
+* Must have all the *Button* component props
+* Must have option to pass any-types of image(svg,png,jpg)
 
 
 
