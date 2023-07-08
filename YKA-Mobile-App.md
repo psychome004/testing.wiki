@@ -48,5 +48,11 @@
 * Router Link
 * Modal (if needed)
 
+#### Tailwind components
+* https://tailwindui.com/components/preview
+
+#### Vuetify Components
+* https://vuetifyjs.com/en/components/buttons/
+
 
 
