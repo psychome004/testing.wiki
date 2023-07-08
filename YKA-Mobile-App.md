@@ -37,6 +37,15 @@
 * Must have all the *Button* component props
 * Must have option to pass any-types of image(svg,png,jpg)
 
+#### Social Share Custom Component
+* https://dev.to/tilakjain123/popup-share-modal-with-social-icons-using-html-css-and-javascript-468f
+
+#### Bottom Sheets
+* https://codepen.io/BaronRector/pen/QWbyXpX
+* https://www.cssscript.com/tag/bottom-sheet/
+* https://github.com/ivteplo/bottom-sheet
+
+
 
 
 #### Footer
