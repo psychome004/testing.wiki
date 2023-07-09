@@ -41,6 +41,7 @@
 * https://dev.to/tilakjain123/popup-share-modal-with-social-icons-using-html-css-and-javascript-468f
 
 #### Bottom Sheets
+* https://vuetifyjs.com/en/components/navigation-drawers/#bottom-drawer
 * https://codepen.io/BaronRector/pen/QWbyXpX
 * https://www.cssscript.com/tag/bottom-sheet/
 * https://github.com/ivteplo/bottom-sheet
