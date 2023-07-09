@@ -67,5 +67,9 @@
 #### Material Components Web Catalog
 * https://material-components.github.io/material-components-web-catalog/#/
 
+#### Check for empty slots in vue
+* https://mokkapps.de/vue-tips/check-if-slot-is-empty
+[Note: In the example footer is a slot (footer is a function. We need to invoke it and check if the output array has object. Comment is included as a component)]
+
 
 
