@@ -25,6 +25,7 @@
 * bgcolor
 * textColor
 * iconColor
+* variant: regular, fixed (think accordingly) 
 * appbar-title: center, left, right [default: left]
 * shadow (if required)
 * Dynamic `:class` should always be put inside `:class` [Shows undefined if we use template-literal syntax]
