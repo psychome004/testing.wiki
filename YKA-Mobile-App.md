@@ -78,3 +78,7 @@
 #### Invoke child component method from parent component using **ref**
 * https://www.programmingbasic.com/call-vue-component-method-from-outside-the-component
 
+#### Loading images efficiently
+* https://css-tricks.com/lazy-loading-images-with-vue-js-directives-and-intersection-observer/
+* https://medium.com/@magyarn/simple-photo-app-with-vue-js-axios-and-flickr-api-part-2-171d108c4678
+
