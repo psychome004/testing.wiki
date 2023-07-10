@@ -4,7 +4,6 @@
 * Add focus effect
 * Test on all flex-container
 * size prop for different size(s)
-* Dynamic `:class` should always be put inside `:class` [Shows undefined if we use template-literal syntax]
 * Stacked button variant (Only if needed -> Can be used inside bottomNav, upvotes etc....)
 
 #### SpIconButton
@@ -13,7 +12,6 @@
 * Add focus effect
 * Remove padding and use width and height
 * size prop for different size(s)
-* Dynamic `:class` should always be put inside `:class` [Shows undefined if we use template-literal syntax]
 * Test on all flex-container
 
 #### SpImageButton
