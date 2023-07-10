@@ -72,6 +72,9 @@
 [Note: In the example footer is a slot (footer is a function. We need to invoke it and check if the output array has object. Comment is included as a component)]
 
 
-## Storybook
+#### Storybook
 * https://github.com/codypearce/material-bread
+
+#### Invoke child component method from parent component using **ref**
+* https://www.programmingbasic.com/call-vue-component-method-from-outside-the-component
 
