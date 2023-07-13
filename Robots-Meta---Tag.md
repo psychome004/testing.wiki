@@ -7,27 +7,32 @@
 * https://stackoverflow.com/questions/28043745/wordpress-remove-robots-meta-tag-noindex
 
 #### WP
-add_filter( 'wp_robots', function( $robots ) {
+`add_filter( 'wp_robots', function( $robots ) {`
 
-				// wp_die();
-				// global $post;
-				// $id = get_the_ID();
+				`// wp_die();`
+				`global $post;`
+				`// $id = get_the_ID();`
 
-				// if ( 19 === $id ) {
-				// 	$robots['noindex'] = true;
-				// }
+				`// if ( 19 === $id ) {`
+				`// 	$robots['noindex'] = true;`
+				`// }`
 
-				// NO INDEX FOR UNREVIEWED
-				if( is_single() && in_category('unreviewed', get_the_ID() ) ){
-					echo '<meta name="robots" content="nasdasdoindex">';
-					// wp_die();
-				}
-				// $robots['noindex'] = true;
+				`// NO INDEX FOR UNREVIEWED`
+				`if( is_single() && in_category('unreviewed', get_the_ID() ) ){`
+					`echo '<meta name="robots" content="nasdasdoindex">';`
+					`// wp_die();`
+				`}`
+				`// $robots['noindex'] = true;`
 
-				// echo "<pre>";
-				// print_r("Hello Robots ".$id );
-				// print_r( $post );
-				// echo "</pre>";
+				`// echo "<pre>";`
+				`// print_r("Hello Robots ".$id );`
+				`// print_r( $post );`
+				`// echo "</pre>";`
 
-				return $robots;
-			} );
+				`return $robots;`
+			`} );`
+
+
+
+
+
