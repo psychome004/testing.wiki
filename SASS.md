@@ -76,6 +76,14 @@ nav{
 ***
 
 #### Built-in Functions
+* Simple map
+
+`$font-weights: (`
+  `"regular": 400,`
+  `"medium": 500,`
+  `"bold": 700,`
+`);`
+
 * map-get("map-name", key);
 
 * lighten("color", percentage)
@@ -83,3 +91,12 @@ nav{
 * darken("color", percentage)
 
 ***
+
+#### How to replcate 
+
+* > 
+* nth-child
+* pseudo-selector
+* hover
+
+
