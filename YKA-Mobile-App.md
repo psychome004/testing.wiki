@@ -25,6 +25,11 @@
 * Button / anchor / router-link
 * class
 
+#### Ripple Effect
+* https://codepen.io/vituja1/pen/oNWzNwq
+* https://github.com/jamessessford/tailwindcss-ripple/blob/main/index.js
+
+
 *Refer (https://mui.com/material-ui/react-button/) 
 * Can have class or props for changing the default heigh [small,medium,large]
 * hover animation
