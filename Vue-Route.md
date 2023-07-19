@@ -1,0 +1,26 @@
+### Update view when the component is being reused
+* Sometimes the components are reused meaning a instance of the component is not create. Hence, the view is not updated even when the route has been changed
+
+* Solution(s)
+1. https://stackoverflow.com/questions/43461882/update-vuejs-component-on-route-change#answer-55999879
+2. Add beforeEach on the router itself
+
+`router.beforeEach((to, from, next) => {`
+  `next();`
+`});`
+
+3. Just add `:key` in the `router-view` component
+
+`<router-view :key="$route.fullPath" />`
+
+***
+
+### Scroll to the top on route change
+* Normally when a new page is opened without page-reload we won't see the top of the page instead the scroll position of the page is somewhere else
+
+* Solution
+1. Add `afterEach` on the router itself and use the `js code`
+
+`router.afterEach(() => {`
+  `document.getElementById("app").scrollIntoView();`
+`});`
