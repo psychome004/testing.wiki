@@ -24,3 +24,6 @@
 `router.afterEach(() => {`
   `document.getElementById("app").scrollIntoView();`
 `});`
+
+### ScrollBehaviour Function
+1. https://router.vuejs.org/guide/advanced/scroll-behavior.html
