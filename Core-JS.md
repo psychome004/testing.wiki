@@ -1,6 +1,8 @@
 ### `Execution Context ??`
 
 * Everything in javascript happens inside an `Execution Context`
+* `Javascript is a synchronous single threaded language`
+* Javascript is a `loosely-typed` language
 
 ### `Components in Execution Context ??`
 
@@ -10,7 +12,7 @@
 #### `Code Component (Jargon: Thread of Execution )`
 1. The code is executed here line by line from top-bottom
 
-* `Javascript is a synchronous single threaded language`
+
 
 ***
 
