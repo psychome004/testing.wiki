@@ -1,0 +1,1 @@
+* https://www.axosoft.com/dev-blog/customizing-tinymce-editor-add-buttons-wordpress
