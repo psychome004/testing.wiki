@@ -1,0 +1,1 @@
+* https://wpscholar.com/blog/internal-wp-rest-api-calls/
