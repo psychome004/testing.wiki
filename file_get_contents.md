@@ -1,0 +1,1 @@
+* https://tutorialsclass.com/php-rest-api-file_get_contents/
