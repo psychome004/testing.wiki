@@ -3,3 +3,4 @@
 * https://stackoverflow.com/questions/51046360/how-to-convert-html-string-to-domnode-to-use-domnodeinsertbefore-in-php
 * https://stackoverflow.com/questions/1528190/how-to-avoid-dom-parsing-adding-html-doctype-head-and-body-tags
 * https://stackoverflow.com/questions/42614587/domdocumentloadhtml-is-converting-htmlentities
+* https://stackoverflow.com/questions/41578046/insert-ads-after-x-paragraph-php
