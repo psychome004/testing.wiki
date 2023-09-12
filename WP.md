@@ -35,3 +35,9 @@ https://www.gcsdesign.com/converting-a-shortcode-to-a-gutenberg-block/
 
 
 ***
+
+### Redirect to `login-page` then back to a `custom-page` using `redirect_to` **query-param**
+1. https://stackoverflow.com/questions/19933095/redirect-private-page-to-login-first-then-display-page-in-wordpress @being-used
+2. https://wordpress.stackexchange.com/questions/256350/redirect-to-login-when-on-private-page-and-when-logged-in-to-specific-page
+
+***
