@@ -41,3 +41,6 @@ https://www.gcsdesign.com/converting-a-shortcode-to-a-gutenberg-block/
 2. https://wordpress.stackexchange.com/questions/256350/redirect-to-login-when-on-private-page-and-when-logged-in-to-specific-page
 
 ***
+
+### Post Admin
+1. https://typerocket.com/ultimate-guide-to-custom-post-types-in-wordpress/
