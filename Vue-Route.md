@@ -27,3 +27,11 @@
 
 ### ScrollBehaviour Function
 1. https://router.vuejs.org/guide/advanced/scroll-behavior.html
+
+### Private Page
+* https://stackoverflow.com/questions/66481911/how-to-use-beforerouteenter-in-setup-hook
+
+### Layout Component
+* https://router.vuejs.org/guide/essentials/nested-routes.html
+
+`NOTE: We can omit name attribute in the route object to use it as wrapper route/component like react js `
