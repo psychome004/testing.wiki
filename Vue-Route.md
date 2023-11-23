@@ -35,3 +35,9 @@
 * https://router.vuejs.org/guide/essentials/nested-routes.html
 
 `NOTE: We can omit name attribute in the route object to use it as wrapper route/component like react js `
+
+### Catch All Route
+* https://jasonwatmore.com/vue-3-catch-all-redirect-default-route-with-vue-router
+* https://www.youtube.com/watch?v=-N78TlOFj-k
+* https://zelig880.com/how-to-setup-a-404-catch-all-route-in-vue-3
+* https://compiletab.com/catch-all-404-routes-vuejs/
