@@ -41,3 +41,7 @@
 * https://www.youtube.com/watch?v=-N78TlOFj-k
 * https://zelig880.com/how-to-setup-a-404-catch-all-route-in-vue-3
 * https://compiletab.com/catch-all-404-routes-vuejs/
+
+### Redirect to 404 / NotFound page but preserve the URL along with query and hash
+* https://router.vuejs.org/guide/essentials/dynamic-matching
+* https://stackoverflow.com/questions/60524184/redirect-to-404-page-without-modifying-the-url-in-vue-js
