@@ -1,0 +1,1 @@
+* https://claritydev.net/blog/display-warning-for-unsaved-form-data-on-page-exit
